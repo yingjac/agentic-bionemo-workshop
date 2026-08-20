@@ -110,7 +110,11 @@ De novo protein binder design proposes new protein sequences intended to recogni
 ```text
 Use the official NVIDIA BioNeMo Agent Toolkit and hosted NVIDIA inference endpoints on build.nvidia.com.
 
-Design a set of 10 protein binders against BACE1. Identify an appropriate public BACE1 structure, select a suitable target region and workflow defaults, run the binder-design workflow, rank the candidates, and summarize the results.
+Design protein binders against BACE1 using the protein-binder-design blueprint.
+Generate two backbones and 5 sequences per backbone.
+Verify the top hits for each backbone and visualize the top protein complex structures.
+
+Identify an appropriate public BACE1 structure, select a suitable target region and workflow defaults, run the binder-design workflow, rank the candidates, and summarize the results.
 ```
 
 ## 4. Run a germline pipeline on human whole-genome sequencing data
@@ -127,13 +131,17 @@ Germline variant calling identifies inherited genomic variants from whole-genome
 ### Prompt 1: Download a human WGS sample
 
 ```text
-Download a publicly available human whole-genome sequencing sample suitable for demonstrating germline variant calling. Confirm the data source and sample information, and prepare the sample for analysis with NVIDIA Parabricks.
+Download a publicly available human whole-genome sequencing file and prepare for analysis with NVIDIA Parabricks.
+
+Confirm the data source and sample information.
 ```
 
 ### Prompt 2: Run the germline pipeline
 
 ```text
-Use NVIDIA Parabricks to run the germline pipeline on the downloaded human WGS sample. Check the available GPU environment and Parabricks version, identify compatible public reference resources, select suitable workflow defaults, run the pipeline, and summarize the results.
+Use NVIDIA Parabricks to run the germline pipeline on the human WGS sample.
+
+Check the available GPU environment and Parabricks version, identify compatible public reference resources, select suitable workflow defaults, run the pipeline, and summarize the results.
 ```
 
 ## Troubleshooting
