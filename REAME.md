@@ -9,7 +9,7 @@ You will:
 1. Curate and screen a small FDA-approved compound library against BACE1.
 2. Generate analogues of caffeine.
 3. Design protein binders against BACE1.
-4. (demo only) Run germline variant calling on a human whole-genome sequencing sample.
+4. (demo only) Run germline variant calling on a human whole-exome sequencing sample.
 
 ## Prerequisite
 
@@ -117,21 +117,21 @@ Verify the top hits for each backbone and visualize the top protein complex stru
 Identify an appropriate public BACE1 structure, select a suitable target region and workflow defaults, run the binder-design workflow, rank the candidates, and summarize the results.
 ```
 
-## 4. Run a germline pipeline on human whole-genome sequencing data
+## 4. Run a germline pipeline on human whole-exome sequencing data
 
 ### Use case
 
-Germline variant calling identifies inherited genomic variants from whole-genome sequencing data. In this activity, the agent obtains a public human WGS sample and uses GPU-accelerated NVIDIA Parabricks to process the sample and call variants.
+Germline variant calling identifies inherited genomic variants from whole-exome sequencing data. In this activity, the agent obtains a public human WES sample and uses GPU-accelerated NVIDIA Parabricks to process the sample and call variants.
 
 ### NVIDIA resources
 
 - **NVIDIA Parabricks** for GPU-accelerated germline analysis.
 - A local or cloud NVIDIA GPU environment capable of running Parabricks.
 
-### Prompt 1: Download a human WGS sample
+### Prompt 1: Download a human WES sample
 
 ```text
-Download a publicly available human whole-genome sequencing file and prepare for analysis with NVIDIA Parabricks.
+Download a publicly available human whole-exome sequencing file and prepare for analysis with NVIDIA Parabricks.
 
 Confirm the data source and sample information.
 ```
@@ -139,7 +139,7 @@ Confirm the data source and sample information.
 ### Prompt 2: Run the germline pipeline
 
 ```text
-Use NVIDIA Parabricks to run the germline pipeline on the human WGS sample.
+Use NVIDIA Parabricks to run the germline pipeline on the human WES sample.
 
 Check the available GPU environment and Parabricks version, identify compatible public reference resources, select suitable workflow defaults, run the pipeline, and summarize the results.
 ```
