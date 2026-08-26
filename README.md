@@ -4,6 +4,8 @@
 
 ## Table of Contents
 
+**Video playlist:** [Agentic AI for Drug Discovery with Codex and BioNeMo Agent Toolkit](https://www.youtube.com/playlist?list=PLXVfsuI-sD48)
+
 - [Introduction and prerequisites](#introduction-and-prerequisites) — [Video](video/clips/workshop-prerequisites.mp4)
 - [BioNeMo for Drug Discovery](#bionemo-for-drug-discovery) — [Video](video/clips/bionemo-for-drug-discovery-overview.mp4)
 - [Setup](#setup)
