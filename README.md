@@ -6,22 +6,22 @@
 
 **Video playlist:** [Agentic AI for Drug Discovery with Codex and BioNeMo Agent Toolkit](https://www.youtube.com/playlist?list=PLXVfsuI-sD48)
 
-- [Introduction and prerequisites](#introduction-and-prerequisites) — [Video](video/clips/workshop-prerequisites.mp4)
-- [BioNeMo for Drug Discovery](#bionemo-for-drug-discovery) — [Video](video/clips/bionemo-for-drug-discovery-overview.mp4)
+- [Introduction and prerequisites](#introduction-and-prerequisites) — [Video](https://www.youtube.com/watch?v=qZ-K5iq-JEM)
+- [BioNeMo for Drug Discovery](#bionemo-for-drug-discovery) — [Video](https://www.youtube.com/watch?v=eZ1j-qdBQ-I)
 - [Setup](#setup)
-  - [0.1 Create an NVIDIA account and API key](#setup-api-key) — [Video](video/clips/create-nvidia-api-key.mp4)
-  - [0.2 Install the NVIDIA BioNeMo Agent Toolkit by prompting](#setup-bionemo-toolkit) — [Video](video/clips/04-install-the-bionemo-agent-toolkit-in-codex.mp4)
-  - [0.3 Set up a GPU environment on NVIDIA Brev](#setup-brev) — [Video](video/clips/link-nvidia-brev-to-codex-revised.mp4)
-- [Example 1: Screen FDA-approved drugs against BACE1](#example-1) — [Video](video/clips/05-run-virtual-screening-of-a-small-molecule-library.mp4)
+  - [0.1 Create an NVIDIA account and API key](#setup-api-key) — [Video](https://www.youtube.com/watch?v=E0ja4DGkBZk)
+  - [0.2 Install the NVIDIA BioNeMo Agent Toolkit by prompting](#setup-bionemo-toolkit) — [Video](https://www.youtube.com/watch?v=wZVc-1uA89M)
+  - [0.3 Set up a GPU environment on NVIDIA Brev](#setup-brev) — [Video](https://www.youtube.com/watch?v=ZBg_iMqPJ1w)
+- [Example 1: Screen FDA-approved drugs against BACE1](#example-1) — [Video](https://www.youtube.com/watch?v=04LdJwZnELE)
 - [Example 2: Generate caffeine analogues](#example-2) — Written activity
-- [Example 3: Design protein binders against BACE1](#example-3) — [Video](video/clips/07-design-protein-binders-against-bace1.mp4)
-- [Example 4: Run a germline pipeline on human WES data](#example-4) — [Video](<video/4 Run Parabricks on WES - workshop final with Brev shutdown v2.mp4>)
+- [Example 3: Design protein binders against BACE1](#example-3) — [Video](https://www.youtube.com/watch?v=gRocObtdJmA)
+- [Example 4: Run a germline pipeline on human WES data](#example-4) — [Video](https://www.youtube.com/watch?v=nkvkHdpG4gk)
 - [Troubleshooting](#troubleshooting)
 - [Official resources](#official-resources)
 
 <a id="introduction-and-prerequisites"></a>
 
-## Introduction and prerequisites — [Video](video/clips/workshop-prerequisites.mp4)
+## Introduction and prerequisites — [Video](https://www.youtube.com/watch?v=qZ-K5iq-JEM)
 
 In this workshop, you will give short scientific requests to Codex or another coding agent. The agent will use skills from the NVIDIA BioNeMo Agent Toolkit, select suitable workflow parameters, call hosted inference endpoints on [build.nvidia.com](https://build.nvidia.com), and organize the results.
 
@@ -43,7 +43,7 @@ You will:
 
 <a id="bionemo-for-drug-discovery"></a>
 
-## BioNeMo for Drug Discovery — [Video](video/clips/bionemo-for-drug-discovery-overview.mp4)
+## BioNeMo for Drug Discovery — [Video](https://www.youtube.com/watch?v=eZ1j-qdBQ-I)
 
 NVIDIA BioNeMo combines hosted biology and chemistry models with agent-ready workflows. The overview video introduces the platform before the hands-on setup and examples.
 
@@ -57,7 +57,7 @@ NVIDIA BioNeMo combines hosted biology and chemistry models with agent-ready wor
 
 <a id="setup-api-key"></a>
 
-### 0.1 Create an NVIDIA account and API key — [Video](video/clips/create-nvidia-api-key.mp4)
+### 0.1 Create an NVIDIA account and API key — [Video](https://www.youtube.com/watch?v=E0ja4DGkBZk)
 
 1. Open [build.nvidia.com](https://build.nvidia.com).
 2. Select **Log In**. Sign in with an NVIDIA account or follow the registration flow to create one.
@@ -69,7 +69,7 @@ NVIDIA BioNeMo combines hosted biology and chemistry models with agent-ready wor
 
 <a id="setup-bionemo-toolkit"></a>
 
-### 0.2 Install the NVIDIA BioNeMo Agent Toolkit by prompting — [Video](video/clips/04-install-the-bionemo-agent-toolkit-in-codex.mp4)
+### 0.2 Install the NVIDIA BioNeMo Agent Toolkit by prompting — [Video](https://www.youtube.com/watch?v=wZVc-1uA89M)
 
 Open Codex or your preferred coding agent in the workshop folder. Attach the NVIDIA API key and paste this prompt:
 
@@ -86,7 +86,7 @@ Allow the agent to run the installation and configuration commands. Restart the 
 
 <a id="setup-brev"></a>
 
-### 0.3 Set up a GPU environment on NVIDIA Brev — [Video](video/clips/link-nvidia-brev-to-codex-revised.mp4)
+### 0.3 Set up a GPU environment on NVIDIA Brev — [Video](https://www.youtube.com/watch?v=ZBg_iMqPJ1w)
 
 This setup is only required for Example 4. You can run through Examples 1-3 by simply calling the NVIDIA NIM API without provisioning your own GPU. For Example 4, a cloud or local GPU environment is needed. In this workshop, we will use NVIDIA Brev. If you have access to other GPU environments, you can modify the prompt to connect your GPU environment to Codex.
 
@@ -105,7 +105,7 @@ In the prompt above, replace the URL with the one for your Brev instance. You ca
 
 <a id="example-1"></a>
 
-## 1. Screen FDA-approved drugs against BACE1 — [Video](video/clips/05-run-virtual-screening-of-a-small-molecule-library.mp4)
+## 1. Screen FDA-approved drugs against BACE1 — [Video](https://www.youtube.com/watch?v=04LdJwZnELE)
 
 
 
@@ -174,7 +174,7 @@ Select suitable workflow defaults and summarize the proposed molecules and their
 
 <a id="example-3"></a>
 
-## 3. Design protein binders against BACE1 — [Video](video/clips/07-design-protein-binders-against-bace1.mp4)
+## 3. Design protein binders against BACE1 — [Video](https://www.youtube.com/watch?v=gRocObtdJmA)
 
 
 
@@ -207,7 +207,7 @@ Identify an appropriate public BACE1 structure, select a suitable target region 
 
 <a id="example-4"></a>
 
-## 4. Run a germline pipeline on human whole-exome sequencing data — [Video](<video/4 Run Parabricks on WES - workshop final with Brev shutdown v2.mp4>)
+## 4. Run a germline pipeline on human whole-exome sequencing data — [Video](https://www.youtube.com/watch?v=nkvkHdpG4gk)
 
 
 
